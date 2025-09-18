@@ -1,0 +1,82 @@
+[
+  {
+    "source": "goblin-market",
+    "item": { "scope": "training", "durationMin": 5 },
+    "amount": 4,
+    "price": { "currency": "gems", "current": 11 },
+    "salePct": 80,
+    "metrics": { "totalMinutes": 20, "minutesPerGem": 1.8182 }
+  },
+  {
+    "source": "goblin-market",
+    "item": { "scope": "research", "durationMin": 5 },
+    "amount": 4,
+    "price": { "currency": "gems", "current": 11 },
+    "salePct": 80,
+    "metrics": { "totalMinutes": 20, "minutesPerGem": 1.8182 }
+  },
+  {
+    "source": "vip-shop",
+    "item": { "scope": "universal", "durationMin": 1440 },
+    "amount": 1,
+    "price": { "currency": "gems", "current": 600 },
+    "salePct": 60,
+    "metrics": { "totalMinutes": 1440, "minutesPerGem": 2.4 }
+  },
+  {
+    "source": "vip-shop",
+    "item": { "scope": "universal", "durationMin": 480 },
+    "amount": 1,
+    "price": { "currency": "gems", "current": 240 },
+    "salePct": 60,
+    "metrics": { "totalMinutes": 480, "minutesPerGem": 2.0 }
+  },
+  {
+    "source": "goblin-market",
+    "item": { "scope": "research", "durationMin": 5 },
+    "amount": 6,
+    "price": { "currency": "gems", "current": 17 },
+    "salePct": 80,
+    "metrics": { "totalMinutes": 30, "minutesPerGem": 1.7647 }
+  },
+  {
+    "source": "goblin-market",
+    "item": { "scope": "training", "durationMin": 5 },
+    "amount": 6,
+    "price": { "currency": "gems", "current": 17 },
+    "salePct": 80,
+    "metrics": { "totalMinutes": 30, "minutesPerGem": 1.7647 }
+  },
+  {
+    "source": "goblin-market",
+    "item": { "scope": "universal", "durationMin": 60 },
+    "amount": 6,
+    "price": { "currency": "gems", "current": 288 },
+    "salePct": 60,
+    "metrics": { "totalMinutes": 360, "minutesPerGem": 1.25 }
+  },
+  {
+    "source": "goblin-market",
+    "item": { "scope": "universal", "durationMin": 60 },
+    "amount": 5,
+    "price": { "currency": "gems", "current": 240 },
+    "salePct": 60,
+    "metrics": { "totalMinutes": 300, "minutesPerGem": 1.25 }
+  },
+  {
+    "source": "goblin-market",
+    "item": { "scope": "research", "durationMin": 60 },
+    "amount": 6,
+    "price": { "currency": "gems", "current": 288 },
+    "salePct": 60,
+    "metrics": { "totalMinutes": 360, "minutesPerGem": 1.25 }
+  },
+  {
+    "source": "goblin-market",
+    "item": { "scope": "research", "durationMin": 60 },
+    "amount": 5,
+    "price": { "currency": "gems", "current": 240 },
+    "salePct": 60,
+    "metrics": { "totalMinutes": 300, "minutesPerGem": 1.25 }
+  }
+]

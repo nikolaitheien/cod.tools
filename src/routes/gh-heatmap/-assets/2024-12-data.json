@@ -1,0 +1,1026 @@
+{
+  "name": "Marksman (ATK)",
+  "data_source": "https://www.youtube.com/watch?v=jrWyUn_1NFk",
+  "data": [
+    {
+      "group": 1,
+      "servers": [
+        { "number": 1, "alliance": "=LF=" },
+        { "number": 2, "alliance": "O2-A" },
+        { "number": 3, "alliance": "-RK-" },
+        { "number": 4, "alliance": "RvO" },
+        { "number": 5, "alliance": "NOIR" },
+        { "number": 6, "alliance": "RE06" },
+        { "number": 7, "alliance": "-TC-" },
+        { "number": 8, "alliance": "M-T" }
+      ],
+      "rank1": 30539200,
+      "rank10": 19337373
+    },
+    {
+      "group": 2,
+      "servers": [
+        { "number": 9, "alliance": "INW4" },
+        { "number": 10, "alliance": "LSL" },
+        { "number": 11, "alliance": "Ex-" },
+        { "number": 12, "alliance": "IBO" },
+        { "number": 13, "alliance": "NORA" },
+        { "number": 14, "alliance": "APEO" },
+        { "number": 15, "alliance": "xsoe" },
+        { "number": 16, "alliance": "!WTF" }
+      ],
+      "rank1": 44052000,
+      "rank10": 11831543
+    },
+    {
+      "group": 3,
+      "servers": [
+        { "number": 17, "alliance": "`ED`" },
+        { "number": 18, "alliance": "BLOC" },
+        { "number": 19, "alliance": "EXP" },
+        { "number": 20, "alliance": "BD20" },
+        { "number": 21, "alliance": "GoH" },
+        { "number": 22, "alliance": "VP22" },
+        { "number": 23, "alliance": "RKT-" },
+        { "number": 24, "alliance": "BW-S" }
+      ],
+      "rank1": 22230304,
+      "rank10": 14906000
+    },
+    {
+      "group": 4,
+      "servers": [
+        { "number": 25, "alliance": "-RN-" },
+        { "number": 26, "alliance": "JVT" },
+        { "number": 27, "alliance": "LAWS" },
+        { "number": 28, "alliance": "R-R" },
+        { "number": 29, "alliance": "SGW" },
+        { "number": 30, "alliance": "-NA-" },
+        { "number": 31, "alliance": "POTC" },
+        { "number": 32, "alliance": "G3N" }
+      ],
+      "rank1": 44464528,
+      "rank10": 18358000
+    },
+    {
+      "group": 5,
+      "servers": [
+        { "number": 33, "alliance": null },
+        { "number": 34, "alliance": "-VH" },
+        { "number": 35, "alliance": null },
+        { "number": 36, "alliance": "FSK" },
+        { "number": 37, "alliance": "CHUB" },
+        { "number": 38, "alliance": "MOJO" },
+        { "number": 39, "alliance": "MoD" },
+        { "number": 40, "alliance": "TFS" }
+      ],
+      "rank1": 47116136,
+      "rank10": 15583570
+    },
+    {
+      "group": 6,
+      "servers": [
+        { "number": 41, "alliance": "BDO" },
+        { "number": 42, "alliance": null },
+        { "number": 43, "alliance": "DDD-" },
+        { "number": 44, "alliance": "DAU" },
+        { "number": 45, "alliance": "--BB" },
+        { "number": 46, "alliance": null },
+        { "number": 47, "alliance": "-FU" },
+        { "number": 48, "alliance": "KoNG" }
+      ],
+      "rank1": 69696970,
+      "rank10": 22570000
+    },
+    {
+      "group": 7,
+      "servers": [
+        { "number": 49, "alliance": "NTS" },
+        { "number": 50, "alliance": null },
+        { "number": 51, "alliance": null },
+        { "number": 52, "alliance": "Grey" },
+        { "number": 53, "alliance": null },
+        { "number": 54, "alliance": ":54:" },
+        { "number": 55, "alliance": "Slr!" },
+        { "number": 56, "alliance": "WTF_" }
+      ],
+      "rank1": 35919877,
+      "rank10": 26111834
+    },
+    {
+      "group": 8,
+      "servers": [
+        { "number": 57, "alliance": "NF57" },
+        { "number": 58, "alliance": null },
+        { "number": 59, "alliance": "Meep" },
+        { "number": 60, "alliance": "ECHO" },
+        { "number": 61, "alliance": "EIS" },
+        { "number": 62, "alliance": "-FG-" },
+        { "number": 63, "alliance": null },
+        { "number": 64, "alliance": "BoM-" }
+      ],
+      "rank1": 69696969,
+      "rank10": 38813740
+    },
+    {
+      "group": 9,
+      "servers": [
+        { "number": 65, "alliance": "NAS" },
+        { "number": 66, "alliance": "ANCS" },
+        { "number": 67, "alliance": "AxT" },
+        { "number": 68, "alliance": "GG/HF" },
+        { "number": 69, "alliance": "-PX-" },
+        { "number": 70, "alliance": "BxS" },
+        { "number": 71, "alliance": "BBO" },
+        { "number": 72, "alliance": "TEPR" }
+      ],
+      "rank1": 38774800,
+      "rank10": 21819925
+    },
+    {
+      "group": 10,
+      "servers": [
+        { "number": 73, "alliance": "SVR" },
+        { "number": 74, "alliance": "H0RD" },
+        { "number": 75, "alliance": "KD75" },
+        { "number": 76, "alliance": "ICE!" },
+        { "number": 77, "alliance": "MFD" },
+        { "number": 78, "alliance": "RVEN" },
+        { "number": 79, "alliance": "L0CY" },
+        { "number": 80, "alliance": "UDF" }
+      ],
+      "rank1": 23667752,
+      "rank10": 13618800
+    },
+    {
+      "group": 11,
+      "servers": [
+        { "number": 81, "alliance": "DBB" },
+        { "number": 82, "alliance": "CFRA" },
+        { "number": 83, "alliance": null },
+        { "number": 84, "alliance": "OG C" },
+        { "number": 85, "alliance": "P2W" },
+        { "number": 86, "alliance": "EXG" },
+        { "number": 87, "alliance": "#DK#" },
+        { "number": 88, "alliance": "DawN" }
+      ],
+      "rank1": 46000000,
+      "rank10": 23707928
+    },
+    {
+      "group": 12,
+      "servers": [
+        { "number": 89, "alliance": "GO!" },
+        { "number": 90, "alliance": "L2NV" },
+        { "number": 91, "alliance": null },
+        { "number": 92, "alliance": "BDR" },
+        { "number": 93, "alliance": null },
+        { "number": 94, "alliance": null },
+        { "number": 95, "alliance": null },
+        { "number": 96, "alliance": "EDS" }
+      ],
+      "rank1": 42081508,
+      "rank10": 20145326
+    },
+    {
+      "group": 13,
+      "servers": [
+        { "number": 97, "alliance": null },
+        { "number": 98, "alliance": null },
+        { "number": 99, "alliance": "MBTR" },
+        { "number": 100, "alliance": null },
+        { "number": 101, "alliance": null },
+        { "number": 102, "alliance": "SPR#" },
+        { "number": 103, "alliance": null },
+        { "number": 104, "alliance": null }
+      ],
+      "rank1": 38116000,
+      "rank10": 12541417
+    },
+    {
+      "group": 14,
+      "servers": [
+        { "number": 105, "alliance": null },
+        { "number": 106, "alliance": null },
+        { "number": 107, "alliance": "HBx" },
+        { "number": 108, "alliance": "VOK" },
+        { "number": 109, "alliance": "-MM-" },
+        { "number": 110, "alliance": "RoG" },
+        { "number": 111, "alliance": "KFO" },
+        { "number": 112, "alliance": null }
+      ],
+      "rank1": 31275000,
+      "rank10": 14629461
+    },
+    {
+      "group": 15,
+      "servers": [
+        { "number": 113, "alliance": "CMAR" },
+        { "number": 114, "alliance": null },
+        { "number": 115, "alliance": "BeK" },
+        { "number": 116, "alliance": "ZOO-" },
+        { "number": 117, "alliance": "SHPs" },
+        { "number": 118, "alliance": "GPX-" },
+        { "number": 119, "alliance": "L-AW" },
+        { "number": 120, "alliance": null }
+      ],
+      "rank1": 46953664,
+      "rank10": 21104000
+    },
+    {
+      "group": 16,
+      "servers": [
+        { "number": 121, "alliance": null },
+        { "number": 122, "alliance": null },
+        { "number": 123, "alliance": null },
+        { "number": 124, "alliance": null },
+        { "number": 125, "alliance": "O-A" },
+        { "number": 126, "alliance": "T-DS" },
+        { "number": 127, "alliance": null },
+        { "number": 128, "alliance": "-LV-" }
+      ],
+      "rank1": 12693042,
+      "rank10": 5106168
+    },
+    {
+      "group": 17,
+      "servers": [
+        { "number": 129, "alliance": "RNN" },
+        { "number": 130, "alliance": "CORN" },
+        { "number": 131, "alliance": "@WAR" },
+        { "number": 132, "alliance": null },
+        { "number": 133, "alliance": null },
+        { "number": 134, "alliance": "L-TS" },
+        { "number": 135, "alliance": "VEX" },
+        { "number": 136, "alliance": null }
+      ],
+      "rank1": 40000420,
+      "rank10": 16926776
+    },
+    {
+      "group": 18,
+      "servers": [
+        { "number": 137, "alliance": null },
+        { "number": 138, "alliance": null },
+        { "number": 139, "alliance": null },
+        { "number": 140, "alliance": "-NN-" },
+        { "number": 141, "alliance": null },
+        { "number": 142, "alliance": null },
+        { "number": 143, "alliance": null },
+        { "number": 144, "alliance": null }
+      ],
+      "rank1": 33691580,
+      "rank10": 12007628
+    },
+    {
+      "group": 19,
+      "servers": [
+        { "number": 145, "alliance": null },
+        { "number": 146, "alliance": "-PB-" },
+        { "number": 147, "alliance": "A2A!" },
+        { "number": 148, "alliance": "DTF" },
+        { "number": 149, "alliance": ":AO:" },
+        { "number": 150, "alliance": "-SH-" },
+        { "number": 151, "alliance": "RGU" },
+        { "number": 152, "alliance": null }
+      ],
+      "rank1": 58007302,
+      "rank10": 17736400
+    },
+    {
+      "group": 20,
+      "servers": [
+        { "number": 153, "alliance": "R-C" },
+        { "number": 154, "alliance": null },
+        { "number": 155, "alliance": "GOS" },
+        { "number": 156, "alliance": "B&R" },
+        { "number": 157, "alliance": "CFN" },
+        { "number": 158, "alliance": null },
+        { "number": 159, "alliance": null },
+        { "number": 160, "alliance": null }
+      ],
+      "rank1": 30443200,
+      "rank10": 18550042
+    },
+    {
+      "group": 21,
+      "servers": [
+        { "number": 161, "alliance": null },
+        { "number": 162, "alliance": "OoC" },
+        { "number": 163, "alliance": null },
+        { "number": 164, "alliance": null },
+        { "number": 165, "alliance": null },
+        { "number": 166, "alliance": null },
+        { "number": 167, "alliance": null },
+        { "number": 168, "alliance": null }
+      ],
+      "rank1": 20268986,
+      "rank10": 6119665
+    },
+    {
+      "group": 22,
+      "servers": [
+        { "number": 169, "alliance": "COTC" },
+        { "number": 170, "alliance": "G00D" },
+        { "number": 171, "alliance": "ASC-" },
+        { "number": 172, "alliance": null },
+        { "number": 173, "alliance": null },
+        { "number": 174, "alliance": null },
+        { "number": 175, "alliance": null },
+        { "number": 176, "alliance": null }
+      ],
+      "rank1": 13949816,
+      "rank10": 7959178
+    },
+    {
+      "group": 23,
+      "servers": [
+        { "number": 177, "alliance": "RAVN" },
+        { "number": 178, "alliance": "IM-G" },
+        { "number": 179, "alliance": null },
+        { "number": 180, "alliance": null },
+        { "number": 181, "alliance": null },
+        { "number": 182, "alliance": "-HP" },
+        { "number": 183, "alliance": "GLR" },
+        { "number": 184, "alliance": null }
+      ],
+      "rank1": 28926018,
+      "rank10": 10293090
+    },
+    {
+      "group": 24,
+      "servers": [
+        { "number": 185, "alliance": null },
+        { "number": 186, "alliance": "ERA" },
+        { "number": 187, "alliance": "SUN!" },
+        { "number": 188, "alliance": "PP--" },
+        { "number": 189, "alliance": null },
+        { "number": 190, "alliance": "-DRE" },
+        { "number": 191, "alliance": "14BS" },
+        { "number": 192, "alliance": null }
+      ],
+      "rank1": 38371487,
+      "rank10": 12551672
+    },
+    {
+      "group": 25,
+      "servers": [
+        { "number": 193, "alliance": "E-N" },
+        { "number": 194, "alliance": null },
+        { "number": 195, "alliance": null },
+        { "number": 196, "alliance": null },
+        { "number": 197, "alliance": "MFS" },
+        { "number": 198, "alliance": "-NS-" },
+        { "number": 199, "alliance": null },
+        { "number": 200, "alliance": null }
+      ],
+      "rank1": 40864464,
+      "rank10": 8542394
+    },
+    {
+      "group": 26,
+      "servers": [
+        { "number": 201, "alliance": null },
+        { "number": 202, "alliance": null },
+        { "number": 203, "alliance": "WwE" },
+        { "number": 204, "alliance": "SIP" },
+        { "number": 205, "alliance": "TRIM" },
+        { "number": 206, "alliance": ":TC:" },
+        { "number": 207, "alliance": "HAM!" },
+        { "number": 208, "alliance": "-SnK" }
+      ],
+      "rank1": 28066772,
+      "rank10": 14124292
+    },
+    {
+      "group": 27,
+      "servers": [
+        { "number": 209, "alliance": null },
+        { "number": 210, "alliance": null },
+        { "number": 211, "alliance": "K211" },
+        { "number": 212, "alliance": null },
+        { "number": 213, "alliance": null },
+        { "number": 214, "alliance": "KL7" },
+        { "number": 215, "alliance": null },
+        { "number": 216, "alliance": "WAN" }
+      ],
+      "rank1": 38490814,
+      "rank10": 14552047
+    },
+    {
+      "group": 28,
+      "servers": [
+        { "number": 217, "alliance": null },
+        { "number": 218, "alliance": "E18" },
+        { "number": 219, "alliance": ":MM:" },
+        { "number": 220, "alliance": "A-C" },
+        { "number": 221, "alliance": "SW7N" },
+        { "number": 222, "alliance": "HOUW" },
+        { "number": 223, "alliance": "HWG" },
+        { "number": 224, "alliance": null }
+      ],
+      "rank1": 48938190,
+      "rank10": 29278826
+    },
+    {
+      "group": 29,
+      "servers": [
+        { "number": 225, "alliance": "IM-W" },
+        { "number": 226, "alliance": "AVIC" },
+        { "number": 227, "alliance": null },
+        { "number": 228, "alliance": "SEAL" },
+        { "number": 229, "alliance": "SSG" },
+        { "number": 230, "alliance": "YMOG" },
+        { "number": 231, "alliance": null },
+        { "number": 232, "alliance": "YBD" }
+      ],
+      "rank1": 44977374,
+      "rank10": 25867542
+    },
+    {
+      "group": 30,
+      "servers": [
+        { "number": 233, "alliance": "SHP&" },
+        { "number": 234, "alliance": null },
+        { "number": 235, "alliance": "ANGE" },
+        { "number": 236, "alliance": "MVP" },
+        { "number": 237, "alliance": null },
+        { "number": 238, "alliance": null },
+        { "number": 239, "alliance": null },
+        { "number": 240, "alliance": "CENT" }
+      ],
+      "rank1": 18800040,
+      "rank10": 8801000
+    },
+    {
+      "group": 31,
+      "servers": [
+        { "number": 241, "alliance": null },
+        { "number": 242, "alliance": "GT_A" },
+        { "number": 243, "alliance": "iFap" },
+        { "number": 244, "alliance": "TG:#" },
+        { "number": 245, "alliance": "GV:M" },
+        { "number": 246, "alliance": null },
+        { "number": 247, "alliance": "3_3" },
+        { "number": 248, "alliance": null }
+      ],
+      "rank1": 30401423,
+      "rank10": 19790090
+    },
+    {
+      "group": 32,
+      "servers": [
+        { "number": 249, "alliance": "WB_" },
+        { "number": 250, "alliance": "BP:T" },
+        { "number": 251, "alliance": "EE!" },
+        { "number": 252, "alliance": null },
+        { "number": 253, "alliance": "Beat" },
+        { "number": 254, "alliance": "Rise" },
+        { "number": 255, "alliance": "WNG!" },
+        { "number": 256, "alliance": "-RP" }
+      ],
+      "rank1": 52328000,
+      "rank10": 25448000
+    },
+    {
+      "group": 33,
+      "servers": [
+        { "number": 257, "alliance": "oWa" },
+        { "number": 258, "alliance": "GOWA" },
+        { "number": 259, "alliance": "wAo" },
+        { "number": 260, "alliance": "OVO-" },
+        { "number": 261, "alliance": null },
+        { "number": 262, "alliance": "262" },
+        { "number": 263, "alliance": null },
+        { "number": 264, "alliance": "MC:1" }
+      ],
+      "rank1": 32386772,
+      "rank10": 14339826
+    },
+    {
+      "group": 34,
+      "servers": [
+        { "number": 265, "alliance": "LOPV" },
+        { "number": 266, "alliance": "RA-C" },
+        { "number": 267, "alliance": "SWNS" },
+        { "number": 268, "alliance": "RA-V" },
+        { "number": 269, "alliance": "TWSK" },
+        { "number": 270, "alliance": "MOON" },
+        { "number": 271, "alliance": "ONE_" },
+        { "number": 272, "alliance": "FRCO" }
+      ],
+      "rank1": 48263634,
+      "rank10": 23570000
+    },
+    {
+      "group": 35,
+      "servers": [
+        { "number": 273, "alliance": "@EVA" },
+        { "number": 274, "alliance": "Kov#" },
+        { "number": 275, "alliance": null },
+        { "number": 276, "alliance": "KoV-" },
+        { "number": 277, "alliance": "HogW" },
+        { "number": 278, "alliance": null },
+        { "number": 279, "alliance": "MBH" },
+        { "number": 280, "alliance": "W-T" }
+      ],
+      "rank1": 32113682,
+      "rank10": 15371622
+    },
+    {
+      "group": 36,
+      "servers": [
+        { "number": 281, "alliance": "LoC-" },
+        { "number": 282, "alliance": "K282" },
+        { "number": 283, "alliance": "RFF" },
+        { "number": 284, "alliance": "RN:W" },
+        { "number": 285, "alliance": "UST-" },
+        { "number": 286, "alliance": "WG:L" },
+        { "number": 287, "alliance": "SJT" },
+        { "number": 288, "alliance": "1UP-" }
+      ],
+      "rank1": 38028356,
+      "rank10": 31641636
+    },
+    {
+      "group": 37,
+      "servers": [
+        { "number": 289, "alliance": "S/T" },
+        { "number": 290, "alliance": "!KOD" },
+        { "number": 291, "alliance": null },
+        { "number": 292, "alliance": "WE-1" },
+        { "number": 293, "alliance": "93HH" },
+        { "number": 294, "alliance": null },
+        { "number": 295, "alliance": null },
+        { "number": 296, "alliance": "MSF" }
+      ],
+      "rank1": 41769020,
+      "rank10": 18844088
+    },
+    {
+      "group": 38,
+      "servers": [
+        { "number": 297, "alliance": "SG97" },
+        { "number": 298, "alliance": "KOR" },
+        { "number": 299, "alliance": "NESS" },
+        { "number": 300, "alliance": "ASI" },
+        { "number": 301, "alliance": "SCS" },
+        { "number": 302, "alliance": "LIF!" },
+        { "number": 303, "alliance": null },
+        { "number": 304, "alliance": null }
+      ],
+      "rank1": 29915435,
+      "rank10": 15210448
+    },
+    {
+      "group": 39,
+      "servers": [
+        { "number": 305, "alliance": "05DK" },
+        { "number": 306, "alliance": null },
+        { "number": 307, "alliance": "DWO" },
+        { "number": 308, "alliance": "_RS_" },
+        { "number": 309, "alliance": "RWR" },
+        { "number": 310, "alliance": "LioN" },
+        { "number": 311, "alliance": "KINT" },
+        { "number": 312, "alliance": "WoW!" }
+      ],
+      "rank1": 37077815,
+      "rank10": 19399477
+    },
+    {
+      "group": 40,
+      "servers": [
+        { "number": 313, "alliance": "AI:3" },
+        { "number": 314, "alliance": "O_o" },
+        { "number": 315, "alliance": "3TL" },
+        { "number": 316, "alliance": "UNiT" },
+        { "number": 317, "alliance": "LEWD" },
+        { "number": 318, "alliance": null },
+        { "number": 319, "alliance": "W-B" },
+        { "number": 320, "alliance": "SPXx" }
+      ],
+      "rank1": 65398000,
+      "rank10": 24189708
+    },
+    {
+      "group": 41,
+      "servers": [
+        { "number": 321, "alliance": "Meh!" },
+        { "number": 322, "alliance": "Ph#x" },
+        { "number": 323, "alliance": "HS-D" },
+        { "number": 324, "alliance": null },
+        { "number": 325, "alliance": "B-E" },
+        { "number": 326, "alliance": "GD:L" },
+        { "number": 327, "alliance": "UHA" },
+        { "number": 328, "alliance": null }
+      ],
+      "rank1": 13978000,
+      "rank10": 2997588
+    },
+    {
+      "group": 42,
+      "servers": [
+        { "number": 329, "alliance": null },
+        { "number": 330, "alliance": null },
+        { "number": 331, "alliance": "BM-E" },
+        { "number": 332, "alliance": "-RP-" },
+        { "number": 333, "alliance": "HOK" },
+        { "number": 334, "alliance": "HON" },
+        { "number": 335, "alliance": "-RS-" },
+        { "number": 336, "alliance": "RSLT" }
+      ],
+      "rank1": 34370000,
+      "rank10": 10007644
+    },
+    {
+      "group": 43,
+      "servers": [
+        { "number": 337, "alliance": "VE-S" },
+        { "number": 338, "alliance": "LH-" },
+        { "number": 339, "alliance": "WNS" },
+        { "number": 340, "alliance": "340F" },
+        { "number": 341, "alliance": "REPS" },
+        { "number": 342, "alliance": "-OR-" },
+        { "number": 343, "alliance": "PW-B" },
+        { "number": 344, "alliance": "DFAM" }
+      ],
+      "rank1": 37544000,
+      "rank10": 14025708
+    },
+    {
+      "group": 44,
+      "servers": [
+        { "number": 345, "alliance": "-IW-" },
+        { "number": 346, "alliance": "AVO" },
+        { "number": 347, "alliance": "KoA" },
+        { "number": 348, "alliance": "_MW_" },
+        { "number": 349, "alliance": "HTF-" },
+        { "number": 350, "alliance": "Bann" },
+        { "number": 351, "alliance": "V351" },
+        { "number": 352, "alliance": "i352" }
+      ],
+      "rank1": 29507735,
+      "rank10": 12802936
+    },
+    {
+      "group": 45,
+      "servers": [
+        { "number": 353, "alliance": "SyNC" },
+        { "number": 354, "alliance": "SyN" },
+        { "number": 355, "alliance": "VN-D" },
+        { "number": 356, "alliance": "V~BF" },
+        { "number": 357, "alliance": "YSS" },
+        { "number": 358, "alliance": "ZMR" },
+        { "number": 359, "alliance": "AoS-" },
+        { "number": 360, "alliance": "SG-" }
+      ],
+      "rank1": 20171884,
+      "rank10": 11646114
+    },
+    {
+      "group": 46,
+      "servers": [
+        { "number": 361, "alliance": null },
+        { "number": 362, "alliance": "SiN'" },
+        { "number": 363, "alliance": null },
+        { "number": 364, "alliance": "WOV" },
+        { "number": 365, "alliance": null },
+        { "number": 366, "alliance": "VW:" },
+        { "number": 367, "alliance": null },
+        { "number": 368, "alliance": null }
+      ],
+      "rank1": 27664247,
+      "rank10": 11136109
+    },
+    {
+      "group": 47,
+      "servers": [
+        { "number": 369, "alliance": "-TMF" },
+        { "number": 370, "alliance": "SlW" },
+        { "number": 371, "alliance": null },
+        { "number": 372, "alliance": null },
+        { "number": 373, "alliance": "REF" },
+        { "number": 374, "alliance": "-APX" },
+        { "number": 375, "alliance": "NxW" },
+        { "number": 376, "alliance": "MAD!" }
+      ],
+      "rank1": 15736713,
+      "rank10": 7784988
+    },
+    {
+      "group": 48,
+      "servers": [
+        { "number": 377, "alliance": "377S" },
+        { "number": 378, "alliance": "Meat" },
+        { "number": 379, "alliance": null },
+        { "number": 380, "alliance": "SURA" },
+        { "number": 381, "alliance": "WInd" },
+        { "number": 382, "alliance": null },
+        { "number": 383, "alliance": "GZLA" },
+        { "number": 384, "alliance": "RR84" }
+      ],
+      "rank1": 20548864,
+      "rank10": 7713867
+    },
+    {
+      "group": 49,
+      "servers": [
+        { "number": 385, "alliance": "JKL" },
+        { "number": 386, "alliance": "PTKG" },
+        { "number": 387, "alliance": "GRZ" },
+        { "number": 388, "alliance": "JPLS" },
+        { "number": 389, "alliance": "SP-A" },
+        { "number": 390, "alliance": "FT90" },
+        { "number": 391, "alliance": "L-91" },
+        { "number": 392, "alliance": "xXx-" }
+      ],
+      "rank1": 23802805,
+      "rank10": 14288000
+    },
+    {
+      "group": 50,
+      "servers": [
+        { "number": 393, "alliance": "IBL" },
+        { "number": 394, "alliance": "Auto" },
+        { "number": 395, "alliance": "CG-" },
+        { "number": 396, "alliance": "LGN~" },
+        { "number": 397, "alliance": "V-MS" },
+        { "number": 398, "alliance": "DIME" },
+        { "number": 399, "alliance": "GXL" },
+        { "number": 400, "alliance": "GvN" }
+      ],
+      "rank1": 8810421,
+      "rank10": 5454472
+    },
+    {
+      "group": 51,
+      "servers": [
+        { "number": 401, "alliance": "GT~" },
+        { "number": 402, "alliance": "402" },
+        { "number": 403, "alliance": "PFAs" },
+        { "number": 404, "alliance": "NOTY" },
+        { "number": 405, "alliance": "IWZ`" },
+        { "number": 406, "alliance": "CAT~" },
+        { "number": 407, "alliance": "GoCo" },
+        { "number": 408, "alliance": "SODB" }
+      ],
+      "rank1": 6761438,
+      "rank10": 2038391
+    },
+    {
+      "group": 52,
+      "servers": [
+        { "number": 409, "alliance": "KRM" },
+        { "number": 410, "alliance": "WE~R" },
+        { "number": 411, "alliance": "VVV~" },
+        { "number": 412, "alliance": "RbR" },
+        { "number": 413, "alliance": "GOK~" },
+        { "number": 414, "alliance": "SH-" },
+        { "number": 415, "alliance": "JAH" },
+        { "number": 416, "alliance": "GOK3" }
+      ],
+      "rank1": 36348648,
+      "rank10": 11369423
+    },
+    {
+      "group": 53,
+      "servers": [
+        { "number": 417, "alliance": "DFN" },
+        { "number": 418, "alliance": "PU-C" },
+        { "number": 419, "alliance": "LS~" },
+        { "number": 420, "alliance": "M420" },
+        { "number": 421, "alliance": "~BM" },
+        { "number": 422, "alliance": "TARO" },
+        { "number": 423, "alliance": "~DW" },
+        { "number": 424, "alliance": "~FF~" }
+      ],
+      "rank1": 20447563,
+      "rank10": 7959847
+    },
+    {
+      "group": 54,
+      "servers": [
+        { "number": 425, "alliance": "-ID-" },
+        { "number": 426, "alliance": "T_Tt" },
+        { "number": 427, "alliance": "AD`" },
+        { "number": 428, "alliance": null },
+        { "number": 429, "alliance": "69P" },
+        { "number": 430, "alliance": "PR-E" },
+        { "number": 431, "alliance": null },
+        { "number": 432, "alliance": "=AW=" }
+      ],
+      "rank1": 5345261,
+      "rank10": 3465143
+    },
+    {
+      "group": 55,
+      "servers": [
+        { "number": 433, "alliance": "TT-A" },
+        { "number": 434, "alliance": "SL!!" },
+        { "number": 435, "alliance": "-VW-" },
+        { "number": 436, "alliance": "PACT" },
+        { "number": 437, "alliance": "SCLA" },
+        { "number": 438, "alliance": null },
+        { "number": 439, "alliance": "blz" },
+        { "number": 440, "alliance": null }
+      ],
+      "rank1": 17604800,
+      "rank10": 8412865
+    },
+    {
+      "group": 56,
+      "servers": [
+        { "number": 441, "alliance": "NiBa" },
+        { "number": 442, "alliance": "-DEL" },
+        { "number": 443, "alliance": "F~F" },
+        { "number": 444, "alliance": "SCL" },
+        { "number": 445, "alliance": "DG-A" },
+        { "number": 446, "alliance": "DGS" },
+        { "number": 447, "alliance": "HUN'" },
+        { "number": 448, "alliance": "VIHE" }
+      ],
+      "rank1": 24935530,
+      "rank10": 6101483
+    },
+    {
+      "group": 57,
+      "servers": [
+        { "number": 449, "alliance": null },
+        { "number": 450, "alliance": "~TK~" },
+        { "number": 451, "alliance": "MAd" },
+        { "number": 452, "alliance": "-VKG" },
+        { "number": 453, "alliance": "WAY" },
+        { "number": 454, "alliance": "VCZ" },
+        { "number": 455, "alliance": "RoP" },
+        { "number": 456, "alliance": "N_W/" }
+      ],
+      "rank1": 10029759,
+      "rank10": 4351262
+    },
+    {
+      "group": 58,
+      "servers": [
+        { "number": 457, "alliance": "SKV" },
+        { "number": 458, "alliance": "ENLI" },
+        { "number": 459, "alliance": null },
+        { "number": 460, "alliance": "LG~F" },
+        { "number": 461, "alliance": "-RPG" },
+        { "number": 462, "alliance": "CK62" },
+        { "number": 463, "alliance": "D0OM" },
+        { "number": 464, "alliance": "WS-" }
+      ],
+      "rank1": 32475757,
+      "rank10": 9865137
+    },
+    {
+      "group": 59,
+      "servers": [
+        { "number": 465, "alliance": "DTYE" },
+        { "number": 466, "alliance": "KST-" },
+        { "number": 467, "alliance": null },
+        { "number": 468, "alliance": "FMT" },
+        { "number": 469, "alliance": "-AF" },
+        { "number": 470, "alliance": "WND!" },
+        { "number": 471, "alliance": "CELA" },
+        { "number": 472, "alliance": "RSX" }
+      ],
+      "rank1": 10284441,
+      "rank10": 5263403
+    },
+    {
+      "group": 60,
+      "servers": [
+        { "number": 473, "alliance": null },
+        { "number": 474, "alliance": "Kiss" },
+        { "number": 475, "alliance": "RD~" },
+        { "number": 476, "alliance": "GSS~" },
+        { "number": 477, "alliance": null },
+        { "number": 478, "alliance": "WG:S" },
+        { "number": 479, "alliance": "CoG" },
+        { "number": 480, "alliance": "VnK" }
+      ],
+      "rank1": 7581563,
+      "rank10": 5075194
+    },
+    {
+      "group": 61,
+      "servers": [
+        { "number": 481, "alliance": "RD_" },
+        { "number": 482, "alliance": "D&A" },
+        { "number": 483, "alliance": "-WW-" },
+        { "number": 484, "alliance": "GOT'" },
+        { "number": 485, "alliance": "CmD" },
+        { "number": 486, "alliance": "AoW" },
+        { "number": 487, "alliance": "DoM" },
+        { "number": 488, "alliance": "RG~" }
+      ],
+      "rank1": 12716959,
+      "rank10": 5539912
+    },
+    {
+      "group": 62,
+      "servers": [
+        { "number": 489, "alliance": "HoT~" },
+        { "number": 490, "alliance": "VoiD" },
+        { "number": 491, "alliance": "E491" },
+        { "number": 492, "alliance": "`KT`" },
+        { "number": 493, "alliance": "Defi" },
+        { "number": 494, "alliance": null },
+        { "number": 495, "alliance": "TOKH" },
+        { "number": 496, "alliance": "DIV1" }
+      ],
+      "rank1": 13458683,
+      "rank10": 5867524
+    },
+    {
+      "group": 63,
+      "servers": [
+        { "number": 497, "alliance": "TC#" },
+        { "number": 498, "alliance": "TG!" },
+        { "number": 499, "alliance": "GS:D" },
+        { "number": 500, "alliance": "-HD-" },
+        { "number": 501, "alliance": "SUN#" },
+        { "number": 502, "alliance": "NmNp" },
+        { "number": 503, "alliance": "WAR#" },
+        { "number": 504, "alliance": "WL:A" }
+      ],
+      "rank1": 21232273,
+      "rank10": 6543157
+    },
+    {
+      "group": 64,
+      "servers": [
+        { "number": 505, "alliance": "K505" },
+        { "number": 506, "alliance": "DGW-" },
+        { "number": 507, "alliance": "Tfa" },
+        { "number": 508, "alliance": "FAIT" },
+        { "number": 509, "alliance": "OoP" },
+        { "number": 510, "alliance": "Ican" },
+        { "number": 511, "alliance": "VlMl" },
+        { "number": 512, "alliance": "UCS" }
+      ],
+      "rank1": 21670162,
+      "rank10": 8446090
+    },
+    {
+      "group": 65,
+      "servers": [
+        { "number": 513, "alliance": null },
+        { "number": 514, "alliance": "#BaS" },
+        { "number": 515, "alliance": "~LV" },
+        { "number": 516, "alliance": "SP16" },
+        { "number": 517, "alliance": "FNIS" },
+        { "number": 518, "alliance": "-EoA" },
+        { "number": 519, "alliance": "UnSp" },
+        { "number": 520, "alliance": "R-NF" }
+      ],
+      "rank1": 15213224,
+      "rank10": 6614327
+    },
+    {
+      "group": 66,
+      "servers": [
+        { "number": 521, "alliance": "TW-D" },
+        { "number": 522, "alliance": "TN22" },
+        { "number": 523, "alliance": null },
+        { "number": 524, "alliance": "IM-A" },
+        { "number": 525, "alliance": "VN!1" },
+        { "number": 526, "alliance": "~AP~" },
+        { "number": 527, "alliance": "GD~" },
+        { "number": 528, "alliance": "PSI-" }
+      ],
+      "rank1": 7851386,
+      "rank10": 6139150
+    },
+    {
+      "group": 67,
+      "servers": [
+        { "number": 529, "alliance": "SL/F" },
+        { "number": 530, "alliance": "KOA#" },
+        { "number": 531, "alliance": "GLT" },
+        { "number": 532, "alliance": "D&D!" },
+        { "number": 533, "alliance": "-LF~" },
+        { "number": 534, "alliance": "WL34" },
+        { "number": 535, "alliance": "DA35" },
+        { "number": 536, "alliance": "SJet" }
+      ],
+      "rank1": 20774416,
+      "rank10": 5935105
+    },
+    {
+      "group": 68,
+      "servers": [
+        { "number": 537, "alliance": "ID37" },
+        { "number": 538, "alliance": "VoD#" },
+        { "number": 539, "alliance": "-WE-" },
+        { "number": 540, "alliance": "DRV" },
+        { "number": 541, "alliance": "RFM" },
+        { "number": 542, "alliance": "INFD" },
+        { "number": 543, "alliance": "sith" },
+        { "number": 544, "alliance": "L544" }
+      ],
+      "rank1": 6522419,
+      "rank10": 5283975
+    }
+  ]
+}
